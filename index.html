@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стройоптторг</title>
+  <style>
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+    }
+
+    .rootpage {
+      background-image: linear-gradient(to bottom, #003740, #04684c);
+      padding: 40px;
+      min-height: 100%;
+      color: #fff;
+    }
+
+    .rootpage__title {
+      margin-bottom: 20px;
+    }
+
+    .rootpage__label {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 15px;
+    }
+
+    .rootpage__list {
+      margin: 0;
+      padding: 0;
+      list-style-position: inside;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .rootpage__item {}
+
+    .rootpage__link {
+      text-decoration: none;
+      color: inherit;
+      font-weight: 500;
+      font-size: 18px;
+    }
+
+    .rootpage__link:visited {
+      color: #aa911e;
+    }
+
+    @media (any-hover: hover) {
+      .rootpage__link:hover {
+        text-decoration: underline;
+      }
+    }
+
+    @media(max-width: 767px) {
+      .rootpage {
+        padding: 15px;
+      }
+
+      .rootpage__title {
+        font-size: 26px;
+      }
+
+      .rootpage__list {
+        gap: 10px;
+      }
+
+      .rootpage__link {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="rootpage">
+    <div class="rootpage__body">
+      <h1 class="rootpage__title">Вёрстка «Стройоптторг»</h1>
+      <p class="rootpage__label">
+        Готовые страницы:
+      </p>
+      <ol class="rootpage__list">
+        <li class="rootpage__item"><a class="rootpage__link" href="home.html" target="_blank">Главная</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="catalog-category.html" target="_blank">Каталог</a>
+        </li>
+        <li class="rootpage__item"><a class="rootpage__link" href="product.html" target="_blank">Страница товара</a>
+        </li><li class="rootpage__item"><a class="rootpage__link" href="about.html" target="_blank">О компании</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="contacts.html" target="_blank">Контакты</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="news.html" target="_blank">Новости</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="delivery.html" target="_blank">Доставка</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="payments.html" target="_blank">Способы оплаты</a>
+        </li><li class="rootpage__item"><a class="rootpage__link" href="refund.html" target="_blank">Возврат</a>
+        </li><li class="rootpage__item"><a class="rootpage__link" href="faq.html" target="_blank">Вопрос-ответ</a>
+        </li><li class="rootpage__item"><a class="rootpage__link" href="reviews.html" target="_blank">Отзывы</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="promotions.html" target="_blank">Все Акции</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="promotions-article.html" target="_blank">Страница
+            акции</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="not-found.html" target="_blank">Страница не
+            найдена</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="compare.html" target="_blank">Сравнение</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="cart.html" target="_blank">Корзина товаров</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="order.html" target="_blank">Оформление заказа</a>
+        </li>
+        <li class="rootpage__item"><a class="rootpage__link" href="order-success.html" target="_blank">Спасибо за
+            заказ</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="login.html" target="_blank">Авторизация</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="register.html" target="_blank">Регистрация</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="recovery-password.html" target="_blank">Восстановление пароля</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="cabinet-profile.html" target="_blank">Кабинет:
+            Профиль</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="edit-profile.html" target="_blank">Кабинет:
+            Редактирование</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="orders-profile.html" target="_blank">Кабинет:
+            Заказы</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="details-order.html" target="_blank">Кабинет: Страница
+            заказа</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="cabinet-delivery.html" target="_blank">Кабинет: Адрес
+            доставки</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="edit-delivery.html" target="_blank">Кабинет:
+            Редактирование доставки</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="cabinet-password.html" target="_blank">Кабинет: Смена
+            пароля</a></li>
+        <li class="rootpage__item"><a class="rootpage__link" href="favorites.html" target="_blank">Избранные товары</a>
+        </li><li class="rootpage__item"><a class="rootpage__link" href="privacy.html" target="_blank">Политика
+            конфиденциальности</a>
+        </li>
+      </ol>
+    </div>
+  </div>
+</body>
+
+</html>
